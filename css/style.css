@@ -1,0 +1,20 @@
+* {
+font-family: Calibri, Arial, Helvetica, sans-serif;
+}
+
+table {
+  border-collapse: collapse;
+  width: 200px;
+  text-align: center; /* center aligns text */
+  margin-top: 10px;
+}
+
+td {
+  border: 1px solid black;
+  padding: 5px;
+}
+
+/* Blue background for numbers divisible by 4 */
+.blue {
+  background-color: lightblue;
+}
